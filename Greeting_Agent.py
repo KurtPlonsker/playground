@@ -11,7 +11,7 @@ from loguru import logger
 from pydantic import BaseModel, Field
 
 NODE_GREET = "greet"
-NODE_NAME_FACT = "name_fa ct"
+NODE_NAME_FACT = "name_fact"
 
 
 # Request model classes
